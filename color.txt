@@ -1,0 +1,49 @@
+{
+    "cmake.options.statusBarVisibility": "visible",
+    "workbench.editorAssociations": {
+        "*.zip": "default"
+    },
+    "python.defaultInterpreterPath": "c:\\Users\\Admin\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "kotlin.languageServer.enabled": false,
+    "kotlin.debugAdapter.enabled": false,
+    "dart.flutterSdkPath": "C:\\FLUTTER\\flutter_windows_3.35.4-stable\\flutter",
+    "redhat.telemetry.enabled": true,
+    "jdk.telemetry.enabled": true,
+    "liveServer.settings.donotShowInfoMsg": true,
+    "files.autoSave": "afterDelay",
+    "files.watcherExclude": {
+        "**/.git/objects/**": true,
+        "**/.git/subtree-cache/**": true,
+        "**/node_modules/**": true,
+        "**/.vscode/**": true
+    },
+    "liveServer.settings.ignoreFiles": [
+        "**/.vscode/**",
+        "**/*.scss",
+        "**/*.sass",
+        "**/*.ts",
+        "**/*~",
+        "**/*.tmp"
+    ],
+    "liveServer.settings.wait": 200,
+    "liveServer.settings.fullReload": true,
+    "[html]": {
+        "editor.defaultFormatter": "vscode.html-language-features"
+    },
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+
+    // 🔥 CUSTOM COMMENT COLOR
+    "editor.tokenColorCustomizations": {
+        "comments": "#ff0000",
+        "textMateRules": [
+            {
+                "scope": "comment",
+                "settings": {
+                    "foreground": "#ff0000"
+                }
+            }
+        ]
+    }
+}
